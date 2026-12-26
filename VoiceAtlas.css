@@ -1,0 +1,26 @@
+.va,.va-dialog{color:#eee7d8;overflow-wrap:anywhere}
+.va h2{font-size:2rem;margin:10px 0}
+.va h3{margin:10px 0 6px}
+.va p{color:#c1b9aa;font-size:14px;line-height:1.55;margin:12px 0}
+.va small,.va-edit small{color:#d2b36b;letter-spacing:.12em;font-size:11px}
+.va article,.va-dialog{background:#181612;border:1px solid #403828;border-radius:14px;padding:22px;min-width:0;overflow:auto}
+.va article{margin-top:16px}
+.va-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:0 16px}
+.va progress{width:100%;accent-color:#be9f55;height:8px}
+.va button,.va-dialog button{font:inherit;background:#29241b;color:#e3c886;border:1px solid #59492d;padding:8px 12px;border-radius:7px;cursor:pointer}
+.va button:hover,.va-dialog button:hover{background:#45391f}
+button.va-edit,.va button.va-edit{border:0;background:transparent;color:inherit;font:inherit;cursor:pointer;padding:3px;overflow-wrap:anywhere;text-align:left}
+.va-edit small{margin-left:10px;text-transform:uppercase}
+.va-dialog{margin:auto;width:min(390px,90vw);text-align:left;font:16px system-ui}
+.va-dialog::backdrop{background:#000a}
+.va-dialog label input{display:block;width:100%;max-width:none;background:#100f0d;color:#fff;font:16px system-ui;border:1px solid #b59a55;border-radius:6px;padding:10px;margin:12px 0}
+.va-dialog button+button{margin-left:10px;background:#b59a55;color:#100f0d}
+.va-dialog p[role=alert]{color:#ffb5a7;font-size:14px;margin:10px 0;white-space:normal}
+.va-track{display:grid;grid-template-columns:24% 1fr;gap:12px;align-items:center;margin:14px 0;font-size:14px}
+.va-track div{height:25px;background:#302c24;position:relative}
+.va-track button{position:absolute;height:100%;padding:0;min-width:2px;background:#c6a85f;border:0;border-radius:3px}
+.va-track:nth-of-type(even) button{background:#8fb1a1}
+.va-track button:hover{background:#ffe4ac}
+.va table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+.va th,.va td{border-bottom:1px solid #393226;padding:12px;text-align:left;min-width:110px}
+.va td{color:#ddc482}
