@@ -5,18 +5,14 @@ Anishka Sharma · Academic project · In development
 
 Follow the waveform while reading a searchable transcript, name speakers and export the parts you need. AudioCloud combines a React interface with a FastAPI backend and a separate Python process for speaker analysis.
 
-<p align="center">
-  <img src=""C:\Users\Anish\Pictures\Screenshots\Screenshot 2026-12-26 160527.png"">
-</p>
+<img width="942" height="802" alt="Screenshot 2026-12-26 160527" src="https://github.com/user-attachments/assets/4ef8f574-f1f1-4db1-91d9-373a5217df9c" />
 
 ## Two ways to listen
 
 If a speaker talks for three seconds in a 17-second clip, **Speech Only** joins their detected turns into a short WAV. **Preserve Timeline** keeps all 17 seconds and silences the gaps so timestamps still line up. Both modes select time ranges from the original mix. Overlapping voices can remain audible.
 
-<p align="center">
-  <img src=""C:\Users\Anish\Pictures\Screenshots\Screenshot 2026-12-26 160317.png"" width="48%">
-  <img src=""C:\Users\Anish\Pictures\Screenshots\Screenshot 2026-12-26 160605.png"" width="48%">
-</p>
+<img width="662" height="392" alt="Screenshot 2026-12-26 160605" src="https://github.com/user-attachments/assets/b95d09bd-e078-4379-8b8e-aae36f4f67a0" />
+
 
 ## Features
 
